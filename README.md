@@ -21,7 +21,7 @@ We first prove the [symmetric case for smooth bodies](Plane/Smooth.lean) by comp
 
 [Plane.lean](Plane.lean) imports the project. The declarations belong to the namespace `Plane`. The main theorem on p. 452 is [`Plane.stability`](Plane/Main.lean).
 
-<details open>
+<details>
 <summary>Statements and proofs</summary>
 
 - **§1.** We prove [linear invariance of the Banach–Mazur distance](Plane/Distance.lean) and the multiplicative inequality for origin-symmetric bodies.
