@@ -1,0 +1,17 @@
+name = "blaschke_santalo_plane"
+version = "0.1.0"
+defaultTargets = ["Plane"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "lp_curvature_stability"
+git = "https://github.com/mohammadivaki/lp-curvature-stability.git"
+rev = "12fb7f26e1f2edfb9edcbe6e7bfe86b0709ec6d6"
+
+[[lean_lib]]
+name = "Plane"
+allowNonModules = true
